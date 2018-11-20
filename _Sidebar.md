@@ -9,7 +9,7 @@
 
 ***
 ### Endpoints
-  * V1 Entities
+  * Entities
     * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
     * [Participant Donations](https://github.com/wesme1337/PublicAPI/wiki/Participant-Donations-Endpoint)
     * [Team Donations](https://github.com/wesme1337/PublicAPI/wiki/Team-Donations-Endpoint)
