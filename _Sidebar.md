@@ -6,6 +6,7 @@
     * [Tutorial](https://github.com/wesme1337/PublicAPI/wiki/Tutorial)
     * [Demos](https://github.com/wesme1337/PublicAPI/wiki/Demos)
 **V1 Endpoint Reference**
+
   * Participant Entities 
     * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
   * Team Entities
