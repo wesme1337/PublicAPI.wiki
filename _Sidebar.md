@@ -2,7 +2,7 @@
   * [Home](https://github.com/wesme1337/PublicAPI/wiki)
   * [Introduction](https://github.com/wesme1337/PublicAPI/wiki/introduction)
   * [Version](https://github.com/wesme1337/PublicAPI/wiki/version)
-  * [Status Codes](https://github.com/wesme1337/PublicAPI/wiki/version)
+  * [Status Codes](https://github.com/wesme1337/PublicAPI/wiki/status-codes)
   * Guides
     * [Tutorial](https://github.com/wesme1337/PublicAPI/wiki/Tutorial)
     * [Demos](https://github.com/wesme1337/PublicAPI/wiki/Demos)
