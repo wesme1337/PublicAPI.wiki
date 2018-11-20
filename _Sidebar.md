@@ -8,4 +8,4 @@
 * Endpoint Reference
     * Participant
     * Team
-      * [Teams](https://github.com/wesme1337/PublicAPI/wiki/Teams)
+      * [Teams](https://github.com/wesme1337/PublicAPI/wiki/Teams-Endpoint)
