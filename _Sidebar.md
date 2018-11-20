@@ -7,5 +7,6 @@
     * [Demos](https://github.com/wesme1337/PublicAPI/wiki/Demos)
 * Endpoint Reference
     * Participant
+      * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
     * Team
       * [Teams](https://github.com/wesme1337/PublicAPI/wiki/Teams-Endpoint)
