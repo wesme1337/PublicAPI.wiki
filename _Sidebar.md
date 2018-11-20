@@ -1,3 +1,4 @@
+### Version 2
   * [Home](https://github.com/wesme1337/PublicAPI/wiki)
   * [Introduction](https://github.com/wesme1337/PublicAPI/wiki/introduction)
   * [Version](https://github.com/wesme1337/PublicAPI/wiki/version)
@@ -7,5 +8,3 @@
   * Endpoint Reference
     * [Participant]
     * [Team]
-
-***
