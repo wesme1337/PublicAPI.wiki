@@ -7,6 +7,6 @@
     * [Demos](https://github.com/wesme1337/PublicAPI/wiki/Demos)
   * V1 Endpoint Reference
     * Entities 
-      * [Donations](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
+      * [Donations](https://github.com/wesme1337/PublicAPI/wiki/Donations-Endpoint)
       * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
       * [Teams](https://github.com/wesme1337/PublicAPI/wiki/Teams-Endpoint)
