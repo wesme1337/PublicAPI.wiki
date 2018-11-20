@@ -9,6 +9,6 @@
   * V1 Endpoint Reference
     * Entities 
       * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
-      * [Participant Donations](https://github.com/wesme1337/PublicAPI/wiki/Donations-Endpoint)
-      * [Team Donations](https://github.com/wesme1337/PublicAPI/wiki/Donations-Endpoint)
+      * [Participant Donations](https://github.com/wesme1337/PublicAPI/wiki/Participant-Donations-Endpoint)
+      * [Team Donations](https://github.com/wesme1337/PublicAPI/wiki/Team-Donations-Endpoint)
       * [Teams](https://github.com/wesme1337/PublicAPI/wiki/Teams-Endpoint)
