@@ -1,8 +1,10 @@
 ### Latest Release Version
-The current version of the DonorDrive REST API is: [Version 3](https://google.com)
+Moving forward, the we will be supporting old versions of the API up until End of Life as noted below. When we sunset an API version, we will be fixing breaking bugs, but not adding any additional features for that version.
 
-We recommend using the URL /v3/[endpoint] for Version 3
+The current version of the DonorDrive REST API is: [Version 1](https://google.com)
 
-### Depreciated Versions
+We recommend using the URL /v1/[endpoint] for Version 1
+
+### Previous Versions
 #### V1
-We depreciated support for v1 on January 1st 1980
+* Still actively maintained.
