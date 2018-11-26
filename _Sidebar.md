@@ -8,9 +8,9 @@
     * [Demos](https://github.com/wesme1337/PublicAPI/wiki/Demos)
 
 ## Entities Reference
-### Activity
+**Activity**
   * [Participant Activity](https://github.com/wesme1337/PublicAPI/wiki/Participant-Activity-Endpoint)
-### Badges
+**Badges**
   * [Participant Badges](https://github.com/wesme1337/PublicAPI/wiki/Participant-Badges-Endpoint)
   * [Team Badges](https://github.com/wesme1337/PublicAPI/wiki/Team-Badges-Endpoint)
 ### Donations
