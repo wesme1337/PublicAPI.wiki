@@ -9,6 +9,7 @@
 
 ***
 ## Endpoints Reference
+### Activity
   * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
   * [Participant Donations](https://github.com/wesme1337/PublicAPI/wiki/Participant-Donations-Endpoint)
   * [Participant Top Donor](https://github.com/wesme1337/PublicAPI/wiki/Participant-Top-Donor-Endpoint)
