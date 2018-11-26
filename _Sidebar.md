@@ -8,25 +8,25 @@
     * [Demos](https://github.com/wesme1337/PublicAPI/wiki/Demos)
 
 ## Entities Reference
-**Activity**
+* Activity
   * [Participant Activity](https://github.com/wesme1337/PublicAPI/wiki/Participant-Activity-Endpoint)
-**Badges**
+* Badges
   * [Participant Badges](https://github.com/wesme1337/PublicAPI/wiki/Participant-Badges-Endpoint)
   * [Team Badges](https://github.com/wesme1337/PublicAPI/wiki/Team-Badges-Endpoint)
-### Donations
+* Donations
   * [Participant Donations](https://github.com/wesme1337/PublicAPI/wiki/Participant-Donations-Endpoint)
   * [Team Donations](https://github.com/wesme1337/PublicAPI/wiki/Team-Donations-Endpoint)
-### Donors
+* Donors
   * [Participant Top Donor](https://github.com/wesme1337/PublicAPI/wiki/Participant-Top-Donor-Endpoint)
   * [Team Top Donor](https://github.com/wesme1337/PublicAPI/wiki/Team-Top-Donor-Endpoint)
-### Events
+* Events
   * [Event](https://github.com/wesme1337/PublicAPI/wiki/Event-Endpoint)
   * [Events](https://github.com/wesme1337/PublicAPI/wiki/Event-Endpoint)
   * [Event Participants](https://github.com/wesme1337/PublicAPI/wiki/Event-Endpoint)
-### Participants
+* Participants
   * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
   * [Participants](https://github.com/wesme1337/PublicAPI/wiki/Participants-Endpoint)
-### Teams
+* Teams
   * [Teams](https://github.com/wesme1337/PublicAPI/wiki/Teams-Endpoint)
   * [Team](https://github.com/wesme1337/PublicAPI/wiki/Team-Endpoint)
   * [Team Participants](https://github.com/wesme1337/PublicAPI/wiki/Team-Participants-Endpoint)
