@@ -12,5 +12,10 @@
 #### Response format
 On a successful HTTP Call, `200` OK will be returned with an object whose body will contain a Participants Badges.
 #### Participant Badge Object
-|Field|Description|
-|---|---|
+|Field|Type|Description|
+|---|---|---|
+|`badgeImageURL` |string|The URL for the avatar image associated with the badge|
+|`description` |string|The badges description|
+|`title` |string|The badges title|
+|`unlockedDateUTC` |string-formatted date|The ISO-8601-formatted date (in UTC) this badge was awarded|
+|`badgeClass` |string|The CSS class associated with the badge|
