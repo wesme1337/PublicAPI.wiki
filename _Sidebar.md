@@ -21,8 +21,11 @@
   * [Team Top Donor](https://github.com/wesme1337/PublicAPI/wiki/Team-Top-Donor-Endpoint)
 * Events
   * [Event](https://github.com/wesme1337/PublicAPI/wiki/Event-Endpoint)
-  * [Events](https://github.com/wesme1337/PublicAPI/wiki/Event-Endpoint)
-  * [Event Participants](https://github.com/wesme1337/PublicAPI/wiki/Event-Endpoint)
+  * [Events](https://github.com/wesme1337/PublicAPI/wiki/Events-Endpoint)
+  * [Event Participants](https://github.com/wesme1337/PublicAPI/wiki/Event-Participants-Endpoint)
+  * [Event Teams](https://github.com/wesme1337/PublicAPI/wiki/Event-Teams-Endpoint)
+  * [Event Group Participants](https://github.com/wesme1337/PublicAPI/wiki/Event-Group-Participants-Endpoint)
+  * [Event Group Teams](https://github.com/wesme1337/PublicAPI/wiki/Event-Group-Teams-Endpoint)
 * Participants
   * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
   * [Participants](https://github.com/wesme1337/PublicAPI/wiki/Participants-Endpoint)
