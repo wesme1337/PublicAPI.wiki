@@ -1,4 +1,4 @@
-### Donordrive API
+## Donordrive API
   * [Home](https://github.com/wesme1337/PublicAPI/wiki)
   * [Introduction](https://github.com/wesme1337/PublicAPI/wiki/introduction)
   * [Version](https://github.com/wesme1337/PublicAPI/wiki/version)
@@ -8,7 +8,7 @@
     * [Demos](https://github.com/wesme1337/PublicAPI/wiki/Demos)
 
 ***
-### Endpoints Reference
+## Endpoints Reference
   * [Participant](https://github.com/wesme1337/PublicAPI/wiki/Participant-Endpoint)
   * [Participant Donations](https://github.com/wesme1337/PublicAPI/wiki/Participant-Donations-Endpoint)
   * [Participant Top Donor](https://github.com/wesme1337/PublicAPI/wiki/Participant-Top-Donor-Endpoint)
